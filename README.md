@@ -11,7 +11,7 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(VPKReplace)
 
-target_link_libraries(main PRIVATE VPKReplace)
+target_link_libraries(name PRIVATE VPKReplace)
 ```
 
 ## Пример
