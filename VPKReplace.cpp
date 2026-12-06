@@ -14,6 +14,7 @@ bool replaceVPK(
     std::filesystem::path vpkFile = vpkPath;
     std::filesystem::path tempDir = vpkFile.parent_path() / "VPKReplace_temp";
     std::filesystem::remove_all(tempDir);
+    std::filesystem::create_directories(tempDir);
 
     auto vpk = vpkpp::VPK::open(vpkPath);
     if (!vpk) return false;
